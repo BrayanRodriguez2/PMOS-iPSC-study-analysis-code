@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the archived release and the related manuscript."
 title: "Analysis code for: Donor-associated variation outweighs PMOS status in patient-derived iPSC transcriptomes: a genotyped, BMI-adjusted study of 14 lines"
 type: software
-version: "1.0.1"
-date-released: "2026-11-09"
+version: "1.1.0"
+date-released: "2026-12-18"
 doi: "https://doi.org/10.5281/zenodo.24025021"
 license: MIT
 repository-code: "https://github.com/BrayanRodriguez2/PMOS-iPSC-study-analysis-code"
@@ -20,9 +20,36 @@ authors:
     given-names: "Vijayachitra"
     orcid: "https://orcid.org/0000-0002-7123-9903"
     affiliation: "Department of Obstetrics and Gynecology, Institute of Clinical Medicine, University of Tartu, Tartu, Estonia"
-abstract: "Analysis code for the genotype QC, imputation, polygenic score and RNA-seq analyses of a study of iPSC lines from women with PMOS and controls. Aggregated result tables are in results/ (CC BY 4.0)."
+abstract: "Analysis code for the genotype QC, imputation, polygenic score and RNA-seq analyses of a study of iPSC lines from women with PMOS and controls, with an allele-specific-expression analysis of the X chromosome and a lookup of the PMOS lead variants in the HipSci eQTL/pQTL results (added in version 1.1.0). Aggregated result tables are in results/ (CC BY 4.0)."
 keywords:
   - iPSC
   - PCOS
   - polygenic risk score
   - RNA-seq
+references:
+  - type: article
+    status: preprint
+    title: "Donor-associated variation outweighs PMOS status in patient-derived iPSC transcriptomes: a genotyped, BMI-adjusted study of 14 lines"
+    doi: "10.64898/2026.11.09.765405"
+    year: 2026
+    authors:
+      - family-names: "Khatun"
+        given-names: "Masuma"
+      - family-names: "Rodriguez Morales"
+        given-names: "Brayan Stiveen"
+      - family-names: "Modhukur"
+        given-names: "Vijayachitra"
+      - family-names: "Apostol"
+        given-names: "Apostol"
+      - family-names: "Lundin"
+        given-names: "Karolina"
+      - family-names: "Arffman"
+        given-names: "Riikka K."
+      - family-names: "Tuuri"
+        given-names: "Timo"
+      - family-names: "Piltonen"
+        given-names: "Terhi T."
+      - family-names: "Tapanainen"
+        given-names: "Juha S."
+      - family-names: "Salumets"
+        given-names: "Andres"

@@ -1,0 +1,7 @@
+analysis	depth_table	n_lines	spearman_rho_vs_log2XIST	spearman_p	2_eroded_diff_mean	2_eroded_p_one_sided	2_eroded_p_two_sided	3_incl_borderline_diff_mean	3_incl_borderline_p_one_sided	3_incl_borderline_p_two_sided
+main (all genotyped lines)	depth10_frac0.10	12	0.4366	0.1558	-40.095	0.9091	0.2576	-22.374	0.8182	0.4227
+without low-level-contamination line(s)	depth10_frac0.10	11	0.3119	0.3504	-34.431	0.8909	0.2909	-15.866	0.7576	0.5273
+main (all genotyped lines)	depth20_frac0.10	12	0.4386	0.1538	-44.3	0.9091	0.2424	-27.652	0.8364	0.3591
+without low-level-contamination line(s)	depth20_frac0.10	11	0.3257	0.3284	-38.539	0.8909	0.3091	-21.111	0.7818	0.4727
+main (all genotyped lines)	depth10_frac0.20	12	0.2603	0.4139	-29.372	0.7879	0.4091	-12.281	0.6136	0.6864
+without low-level-contamination line(s)	depth10_frac0.20	11	0.0979	0.7745	-22.318	0.7454	0.5636	-4.1168	0.4848	0.9454

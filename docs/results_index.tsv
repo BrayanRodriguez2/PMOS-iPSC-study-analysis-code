@@ -41,3 +41,10 @@ results/08_preprint_tasks/min_20_genes_summary.tsv	08_preprint_tasks/03_min_dire
 results/08_preprint_tasks/array_pca_variance.tsv	08_preprint_tasks/02_array_pca_report	Variance explained by the array PCs
 results/08_preprint_tasks/S3_lead_variants_updated.tsv	08_preprint_tasks/07_update_S2_S3	Updated table of the 29 lead variants
 results/08_preprint_tasks/s7a_vs_moolhuijsen_genes.tsv	08_preprint_tasks/04_s7a_vs_paper	Consensus genes of the manuscript table against the GWAS supplement
+results/09_XIST_allele_specific_expression/ase_per_line_summary.tsv	09_XIST_allele_specific_expression/04_ase_analysis	Per-line allele-specific expression summary of the X (Table S19)
+results/09_XIST_allele_specific_expression/ase_tests.tsv	09_XIST_allele_specific_expression/04_ase_analysis	Spearman and exact permutation tests of biallelic X expression against XIST, with sensitivity analyses (Table S19)
+results/09_XIST_allele_specific_expression/sensitivity_tests.tsv	09_XIST_allele_specific_expression/07_loh_and_heterogeneity	Main tests repeated with depth >= 20 and fraction >= 0.20 (Table S19)
+results/09_XIST_allele_specific_expression/heterogeneity_per_line.tsv	09_XIST_allele_specific_expression/04_ase_analysis; 07_loh_and_heterogeneity	Homogeneity of the minor-allele fraction within each line (dispersion chi-square per df)
+results/10_HipSci_eQTL_pQTL_lookup/HipSci_QTL_lookup_29_PRS_SNPs.xlsx	10_HipSci_eQTL_pQTL_lookup/08_make_excel	Lookup of the 29 PMOS lead variants and candidate genes in the complete HipSci eQTL and pQTL results (sheets eQTL, pQTL, README)
+results/10_HipSci_eQTL_pQTL_lookup/sign_check_summary.tsv	10_HipSci_eQTL_pQTL_lookup/05_sign_check	Sign agreement used to establish the allele of the Mirauta beta
+results/10_HipSci_eQTL_pQTL_lookup/gene_own_lead_qtl_vs_prs_snp.tsv	10_HipSci_eQTL_pQTL_lookup/09_gene_lead_qtl_vs_prs_snp	Strongest cis variant stored for each tested gene/protein and its LD with the PMOS lead variant

@@ -143,3 +143,29 @@ release_script	original_step_script	what_it_produces	run_mode
 08_preprint_tasks/06_x_het.sbatch	83b_x_het.sbatch	Heterozygosity of chromosome X per sample (raw array).	sbatch
 08_preprint_tasks/07_update_S2_S3.py	83_update_S2_S3.py	Updated supplementary tables S2 (sample QC) and S3 (lead variants).	sbatch
 08_preprint_tasks/07_update_S2_S3.sbatch	83_update_S2_S3.sbatch	Updated supplementary tables S2 (sample QC) and S3 (lead variants).	sbatch
+09_XIST_allele_specific_expression/00_make_xci_status_table.py	new in v1.1.0	Table of XCI status per gene (escape / variable / inactive) from Supplementary Table 1 of Tukiainen et al. 2017.	local
+09_XIST_allele_specific_expression/01_x_het_sites.sbatch	XIST_ASE/01_x_het_sites.sbatch	Heterozygous exonic SNPs of each donor (non-PAR X and autosomes) from the raw array genotypes; calls 02_het_sites.py.	sbatch
+09_XIST_allele_specific_expression/02_het_sites.py	XIST_ASE/02_het_sites.py	Per-line lists of heterozygous exonic SNPs oriented to GRCh38 and the aggregated filter cascade (counts only).	sbatch
+09_XIST_allele_specific_expression/03_ase_counts.sbatch	XIST_ASE/03_ase_counts.sbatch	Allele-specific read counts at the heterozygous SNPs of each line from the STAR alignments (array job).	sbatch
+09_XIST_allele_specific_expression/04_ase_analysis.py	XIST_ASE/04_ase_analysis.py	Allele-specific expression of the X per line, Spearman and exact permutation tests, sensitivity analyses, figure (Table S19).	sbatch
+09_XIST_allele_specific_expression/05_ase_analysis.sbatch	XIST_ASE/05_ase_analysis.sbatch	Runs 04_ase_analysis.py (Table S19: ase_per_line_summary, ase_tests, sensitivity_tests).	sbatch
+09_XIST_allele_specific_expression/06_array_x_quality.py	XIST_ASE/06_array_x_quality.py	Quality of the donors' array calls on the X (BAF, LRR, GenTrain, homozygous runs) from the GTC files.	sbatch
+09_XIST_allele_specific_expression/06_array_x_quality.sbatch	XIST_ASE/06_array_x_quality.sbatch	Runs 06_array_x_quality.py.	sbatch
+09_XIST_allele_specific_expression/07_loh_and_heterogeneity.py	XIST_ASE/07_loh_and_heterogeneity.py	X position of the minor-allele fraction, expressed allele, autosomal LOH screen, X dosage proxy, heterogeneity within lines, sensitivity comparison.	sbatch
+09_XIST_allele_specific_expression/07_loh_and_heterogeneity.sbatch	XIST_ASE/07_loh_and_heterogeneity.sbatch	Runs 07_loh_and_heterogeneity.py.	sbatch
+09_XIST_allele_specific_expression/08_heterogeneity_HEL363.py	XIST_ASE/08_heterogeneity_HEL363.py	Dispersion (Cochran chi-square / df) of the minor-allele fraction for HEL363.2 and reference lines, same method as step 07.	sbatch
+09_XIST_allele_specific_expression/08_heterogeneity_HEL363.sbatch	new in v1.1.0	Runs 08_heterogeneity_HEL363.py.	sbatch
+10_HipSci_eQTL_pQTL_lookup/00_build_ref_tables.py	new in v1.1.0	Input tables of the HipSci lookup (29 lead variants, 33 locus-gene pairs) from tables of this repository.	local
+10_HipSci_eQTL_pQTL_lookup/01_download.sh	HipSci_QTL/01_download.sh	Downloads and checks the two complete HipSci QTL result files (Mirauta et al. 2020, Figshare).	login
+10_HipSci_eQTL_pQTL_lookup/02_h5_structure.py	HipSci_QTL/02_h5_structure.py	Prints the structure of a HipSci QTL .h5 file (inspection only).	login
+10_HipSci_eQTL_pQTL_lookup/03_h5_scan.py	HipSci_QTL/03_h5_scan.py	Inspection of the .h5 files: structure, cis window, coverage of the candidate genes and lead variants (no association results).	sbatch
+10_HipSci_eQTL_pQTL_lookup/03_h5_scan.sbatch	HipSci_QTL/03_h5_scan.sbatch	Runs 03_h5_scan.py.	sbatch
+10_HipSci_eQTL_pQTL_lookup/04_download_external.sbatch	HipSci_QTL/04_download_external.sbatch	Downloads the eQTL Catalogue r8 HipSci 'ge' dataset, the hg19ToHg38 chain and the 1000 Genomes sample panel.	sbatch
+10_HipSci_eQTL_pQTL_lookup/05_sign_check.py	HipSci_QTL/05_sign_check.py	Allele of the Mirauta beta: sign agreement with the eQTL Catalogue (liftover GRCh37 to GRCh38) and pQTL vs eQTL.	sbatch
+10_HipSci_eQTL_pQTL_lookup/05_sign_check.sbatch	HipSci_QTL/05_sign_check.sbatch	Runs 05_sign_check.py.	sbatch
+10_HipSci_eQTL_pQTL_lookup/06_extract_1kg.sbatch	HipSci_QTL/06_extract_1kg.sbatch	1000 Genomes phase 3 EUR windows (+-500 kb) around the 29 lead variants.	sbatch
+10_HipSci_eQTL_pQTL_lookup/07_match_snps_genes.py	HipSci_QTL/07_match_snps_genes.py	Lead variant x candidate gene match in the complete HipSci eQTL/pQTL results (direct or proxy, risk-allele orientation, BH-FDR).	sbatch
+10_HipSci_eQTL_pQTL_lookup/07_match_snps_genes.sbatch	HipSci_QTL/07_match_snps_genes.sbatch	Runs 07_match_snps_genes.py.	sbatch
+10_HipSci_eQTL_pQTL_lookup/08_make_excel.py	HipSci_QTL/08_make_excel.py	Supplementary Excel table of the HipSci lookup (sheets eQTL, pQTL, README).	local
+10_HipSci_eQTL_pQTL_lookup/09_gene_lead_qtl_vs_prs_snp.py	HipSci_QTL/09_gene_lead_qtl_vs_prs_snp.py	Strongest cis variant stored for each tested gene/protein and its LD with the PMOS lead variant.	sbatch
+10_HipSci_eQTL_pQTL_lookup/09_gene_lead_qtl_vs_prs_snp.sbatch	HipSci_QTL/09_gene_lead_qtl_vs_prs_snp.sbatch	Runs 09_gene_lead_qtl_vs_prs_snp.py.	sbatch

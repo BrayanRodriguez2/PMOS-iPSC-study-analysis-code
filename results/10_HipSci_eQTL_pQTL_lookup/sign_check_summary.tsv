@@ -1,0 +1,11 @@
+test	n_pairs	n_agree_if_beta_is_2nd_allele	pct_agree
+eQTL Mirauta vs Catalogue ge: all strong pairs	160589	158020	98.4
+eQTL Mirauta vs Catalogue ge: non-palindromic	135861	133633	98.36
+eQTL Mirauta vs Catalogue ge: catalogue ALT = 2nd allele (no flip)	160066	157570	98.44
+eQTL Mirauta vs Catalogue ge: catalogue ALT = 1st allele (flipped)	523	450	86.04
+eQTL Mirauta vs Catalogue ge: lead pair per gene	1937	1932	99.74
+eQTL Mirauta vs Catalogue ge: lead pair per gene, non-palindromic	1598	1593	99.69
+eQTL Mirauta vs Catalogue ge: p<1e-12 both	78425	76117	97.06
+pQTL vs Mirauta eQTL (same snp_id): all strong-in-both pairs	11840	11806	99.71
+pQTL vs Mirauta eQTL: lead pair per protein	163	162	99.39
+pQTL vs Mirauta eQTL: p<1e-12 both	3983	3983	100.0

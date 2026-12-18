@@ -33,7 +33,7 @@ export TOPMED_URL_SNPS_TYPED_ONLY="PASTE_PRIVATE_URL"
 export FOCAL_SAMPLE_IDS=""              # samples examined in the contamination/identity diagnostics (02_contamination_identity)
 export COMPARISON_SAMPLE_IDS=""         # extra samples drawn next to the focal ones in 02_contamination_identity/11_het_baf_vs_rna.py
 export ANNOTATE_SAMPLE_IDS=""           # samples labelled in the IBS0 figure (02_contamination_identity/12_ibs0_donor_profile.py)
-export CONTAMINATED_SAMPLE_IDS=""       # samples with a contamination signal, highlighted in 03_.../07_qc_only_verify.py and 04_.../08_sample_checks.py
+export CONTAMINATED_SAMPLE_IDS=""       # samples with a contamination signal, highlighted in 03_.../07_qc_only_verify.py and 04_.../08_sample_checks.py; not genotyped in 09_XIST_allele_specific_expression/01_x_het_sites.sbatch
 export SENSITIVITY_EXCLUDE_IDS=""       # samples removed from the 135-sample sensitivity set (05_PRS/22_prs_analysis.py)
 export LOWLEVEL_SAMPLE_IDS=""           # sample(s) with a low-level contamination estimate, excluded in one sensitivity analysis (05_PRS/22_prs_analysis.py)
 export KEY_CHECK_SAMPLE_IDS=""          # donors printed in the array-ID <-> line key check (08_preprint_tasks/02_array_pca_report.py)
@@ -41,6 +41,19 @@ export EXTRA_PLOT_SAMPLE_IDS=""         # samples marked in the all-140 PCA figu
 export EXCLUDED_FROM_135_IDS=""         # samples missing from the 135-sample sensitivity set (08_preprint_tasks/07_update_S2_S3.py)
 export RELATED_PAIR_SAMPLE_IDS=""       # samples of a related pair omitted from the genotype-PC panel of Fig 2G (original_analysis/.../figs.py; IDs held by the authors)
 
+# ---- 09_XIST_allele_specific_expression (added in v1.1.0; all empty by default, set them to run that folder) ----------
+export LINE_DONOR_MAP=""                # tab-separated file, no header: <iPSC line, e.g. HELxxx.y> <array sample ID (IID of the PLINK .fam)>; held by the data owners
+export RNA_SAMPLES_TSV=""               # tab-separated table with header: column 1 = RNA-seq folder name (STAR output sub-folder), column 2 = iPSC line
+export XIST_NORM_COUNTS=""              # normalised reverse-stranded counts, gene symbols x lines (06_RNAseq_counts_and_DE_validation/03_counts_qc_norm.py: norm_counts_symbol.tsv.gz)
+export LINE_META_TSV=""                 # line metadata, first column = line, a column named 'group' (control / PMOS)
+export XCI_STATUS_TSV=""                # XCI status per gene (gene_id, gene_name, status, start, end), built from Tukiainen et al. 2017 Suppl. Table 1 with 09_.../00_make_xci_status_table.py
+export LOWLEVEL_LINES=""                # optional, comma-separated iPSC lines with a low-level contamination estimate (sensitivity analysis in 09_.../05_ase_analysis.sbatch)
+export SAMPLE_INTENSITY_METRICS=""      # per-sample intensity table of the contamination diagnostic (02_contamination_identity), columns IID and chip_position (GTC file stem); used by 09_.../06_array_x_quality.sbatch
+
+# ---- 10_HipSci_eQTL_pQTL_lookup (added in v1.1.0; empty = defaults) ---------------------------------------------------
+export HIPSCI_DIR=""                    # working directory of the HipSci lookup (raw/, raw_ext/, ref/, ld/, work/, tables/); empty = ${PROJECT_DIR}/HipSci_QTL
+export HIPSCI_PYLIB=""                  # optional folder with the extra Python packages (h5py, duckdb, pyliftover, openpyxl) if they are not installed in the conda environment
+export GTF=""                           # GENCODE annotation GTF (v50 was used) for 10_.../03_h5_scan.sbatch (symbol to Ensembl ID mapping)
 # ---- SLURM -----------------------------------------------------------------------
 # The .sbatch files contain the placeholders YOUR_SLURM_ACCOUNT and YOUR_PARTITION in their #SBATCH lines (SLURM does not expand variables there).
 # Replace them once, e.g.:  sed -i 's/YOUR_SLURM_ACCOUNT/myaccount/; s/YOUR_PARTITION/myqueue/' ${CODE_DIR}/*/*.sbatch
