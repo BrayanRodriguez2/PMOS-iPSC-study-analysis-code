@@ -28,7 +28,7 @@ This repository has two complementary parts.
 | `06_RNAseq_counts_and_DE_validation/` | Gene counts (featureCounts), library orientation, QC and normalisation, independent re-implementation of the gene-wise expression analyses, DESeq2/limma-voom checks. | 6 |
 | `07_gene_set_analyses/` | Gene-set score replication, GSEA (fgsea) with an exact sample-label permutation calibration. | 7 |
 | `08_preprint_tasks/` | Array PCA, direction check of published genes, consensus-gene check, updated sample-QC and lead-variant tables. | 8 |
-| `09_XIST_allele_specific_expression/` | Allele-specific expression at heterozygous X SNPs of XCI-subject genes in the iPSC lines (XIST-low lines vs normal XIST), autosomal positive control, LOH and array-quality checks, heterogeneity of the minor-allele fraction (v1.1.0). Table S19. | 9 (after 02, 06) |
+| `09_XIST_allele_specific_expression/` | Allele-specific expression at heterozygous X SNPs of XCI-subject genes in the iPSC lines (XIST-low lines vs normal XIST), autosomal positive control, LOH and array-quality checks, heterogeneity of the minor-allele fraction (v1.1.0). | 9 (after 02, 06) |
 | `10_HipSci_eQTL_pQTL_lookup/` | Lookup of the 29 PMOS lead variants and their candidate genes in the complete HipSci cis-eQTL and cis-pQTL results (Mirauta et al. 2020): beta-allele check, 1000 Genomes proxies, match, FDR, Excel table (v1.1.0). | 10 (after 05, 08) |
 | `config/` | `config.example.sh`: every path and site-specific setting as a variable. | - |
 | `envs/` | Conda environment exports (versions pinned, no build strings). | - |
