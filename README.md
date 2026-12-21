@@ -2,7 +2,7 @@
 
 Code for the genotype, imputation, polygenic-score and RNA-seq analyses (and, from v1.1.0, an allele-specific-expression analysis of the X chromosome and a lookup of the PMOS lead variants in the HipSci eQTL/pQTL results) of a study of undifferentiated iPSC lines derived from women with polyendocrine metabolic ovarian syndrome (PMOS; formerly polycystic ovary syndrome, PCOS) and controls, with donor genotypes from an Illumina GSA array.
 
-**Related manuscript:** Donor-associated variation outweighs PMOS status in patient-derived iPSC transcriptomes: a genotyped, BMI-adjusted study of 14 lines, Masuma Khatun, Brayan Stiveen Rodriguez Morales, Vijayachitra Modhukur, Apostol Apostol, Karolina Lundin, Riikka K. Arffman, Timo Tuuri, Terhi T. Piltonen, Juha S. Tapanainen, Andres Salumets. Preprint (bioRxiv): https://doi.org/10.64898/2026.11.09.765405. The citation of the published version will be added upon publication.
+**Related manuscript:** Donor-associated variation outweighs PMOS status in patient-derived iPSC transcriptomes: a genotyped, BMI-adjusted study of 14 lines, Masuma Khatun, Brayan Stiveen Rodriguez Morales, Vijayachitra Modhukur, Apostol Apostol, Karolina Lundin, Riikka K. Arffman, Timo Tuuri, Terhi T. Piltonen, Juha S. Tapanainen, Andres Salumets. Preprint (bioRxiv): https://doi.org/10.64898/2026.11.09.765405.
 
 **Version:** 1.1.0 (2026-12-18). Adds two analyses in new folders (`09_XIST_allele_specific_expression/`, `10_HipSci_eQTL_pQTL_lookup/`); folders `00_` to `08_` and `original_analysis/` are unchanged from 1.0.1, which remains valid for the preprint (see "Changes in v1.1.0" below). Changes of 1.0.1 with respect to 1.0.0 are kept in the same section.
 
